@@ -1,0 +1,9 @@
+setup entire brain
+
+---
+
+++use existing watcher, with no paid agent runs
+
+---
+
+git pr
